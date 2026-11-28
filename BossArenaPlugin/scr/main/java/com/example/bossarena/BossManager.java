@@ -510,6 +510,12 @@ public class BossManager {
 
         int chestSize = plugin.getConfig().getInt("chest.size", 54);
         chestInventory = Bukkit.createInventory(null, chestSize, ChatColor.GOLD + "⭐ Сундук босса ⭐");
+
+        // ★ Применяем бонус к луту ★
+        if (activeBossData != null) {
+            currentLootManager.setLootBonus(activeBossData.lootBonus);
+        }
+
         List<ItemStack> loot = currentLootManager.generateLoot();
         currentLootManager.fillChest(chestInventory, loot);
         saveChestState();

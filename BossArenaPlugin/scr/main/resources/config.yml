@@ -438,6 +438,7 @@ bosses:
     respawn_delay: 30                        # Задержка респавна (сек)
     required_environment: "NORMAL"           # Мир (NORMAL / NETHER / THE_END)
     price: 500                               # Цена покупки вызова (в кристаллах)
+    loot_bonus: 0.0                          # Бонус к шансу дропа (+0%)
     arena:
       enabled: true                          # Привязывать к арене
     spawn:                                   # Точка спавна
@@ -467,6 +468,7 @@ bosses:
     respawn_delay: 30                        # Задержка
     required_environment: "NORMAL"           # Мир
     price: 750                               # Цена
+    loot_bonus: 0.0                          # Бонус к шансу дропа (+0%)
     arena:
       enabled: true                          # Привязка к арене
     spawn:                                   # Точка спавна
@@ -496,6 +498,7 @@ bosses:
     respawn_delay: 30                        # Задержка
     required_environment: "NORMAL"           # Мир
     price: 600                               # Цена
+    loot_bonus: 0.0                          # Бонус к шансу дропа (+0%)
     arena:
       enabled: true                          # Привязка
     spawn:                                   # Точка
@@ -524,6 +527,7 @@ bosses:
     respawn_delay: 30                        # Задержка
     required_environment: "NETHER"           # Мир
     price: 1500                              # Цена
+    loot_bonus: 1.0                          # +1% к шансу дропа
     arena:
       enabled: true                          # Привязка
     spawn:                                   # Точка
@@ -553,6 +557,7 @@ bosses:
     respawn_delay: 60                        # Задержка
     required_environment: "THE_END"          # Мир
     price: 5000                              # Цена
+    loot_bonus: 2.0                          # +2% к шансу дропа
     arena:
       enabled: true                          # Привязка
     spawn:                                   # Точка

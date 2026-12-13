@@ -165,6 +165,31 @@ custom_items:
     glow: true                                # Свечение
     unbreakable: true                         # Неразрушимый
 
+tesseract:
+  enabled: true
+  material: "PLAYER_HEAD"
+  texture: "ВСТАВЬ_BASE64_ТЕСЕРАКТА"
+  name: "&b&l🌀 Тесеракт"
+  lore:
+    - "&7Четырёхмерный гиперкуб."
+    - "&7Искажает пространство и время."
+    - ""
+    - "&6★ АКТИВНАЯ СПОСОБНОСТЬ:"
+    - "&b✦ ПКМ: &fТелепортация вперёд"
+    - "&b✦ Перезарядка: &f15 сек"
+    - ""
+    - "&4&l★ ★ ★ ★ ★ МИФИЧЕСКИЙ ПРЕДМЕТ! ★ ★ ★ ★ ★"
+    - "&4&lШАНС: 0.05%"
+  stats:
+    GENERIC_ATTACK_DAMAGE: 10.0
+    GENERIC_MOVEMENT_SPEED: 0.01
+  potion_effects:
+    REGENERATION:
+      duration: 999999
+      level: 4
+  glow: true
+  unbreakable: true
+
   ring_of_mage:                               # Кольцо Мага
     enabled: true                             # Включено
     material: "PRISMARINE_CRYSTALS"           # Материал
